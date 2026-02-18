@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Github Profile Search</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div class="container">
+        <!-- search bar -->
+        <h1>GitHub Profile Search </h1>
+        <div class="search-box">
+            <input type="text" id = "search-input" placeholder="Enter Github username....."/>
+            <button id="searchbtn">Search</button>
+        </div>
+
+        <!-- recent searches -->
+         <div class="recent-section">
+            <p class="recent-label">Recent Searches </p>
+            <div id="recentTags"></div>
+         </div>
+
+         <!-- result area -->
+          <div id = "result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
